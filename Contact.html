@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Me | Tekalgn Admassu</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">Tekalgn Admassu</a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+       <button class="theme-toggle" type="button">
+    Dark Mode
+</button>
+    </header>
+
+    
+    <!-- ================= CONTACT PAGE ================= -->
+
+    <main class="contact-page">
+
+        <!-- Page Heading -->
+
+        <section class="contact-heading">
+
+            <h1>Contact Me</h1>
+
+            <p>
+                Have a question, project idea, or want to meet me?
+                Feel free to contact me using the form below.
+                I would be happy to hear from you.
+            </p>
+
+        </section>
+
+
+        <!-- Contact Layout -->
+
+        <section class="contact-container">
+
+
+            <!-- ================= CONTACT FORM ================= -->
+
+            <div class="contact-form-box">
+
+                <h2>Send Me a Message</h2>
+
+                <p class="form-intro">
+                    Please complete the form below with your information.
+                </p>
+
+
+                <form id="contactForm">
+
+                    <!-- Full Name -->
+
+                    <div class="form-group">
+
+                        <label for="fullName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required
+                            minlength="3">
+
+                    </div>
+
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@gmail.com"
+                            required>
+
+                    </div>
+
+
+                    <!-- Phone Number -->
+
+                    <div class="form-group">
+
+                        <label for="phone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            required
+                            pattern="[0-9+\-\s]{7,20}">
+
+                    </div>
+
+
+                    <!-- Subject -->
+
+                    <div class="form-group">
+
+                        <label for="subject">Subject</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="What is your message about?"
+                            required>
+
+                    </div>
+
+
+                    <!-- Meeting Date -->
+
+                    <div class="form-group">
+
+                        <label for="meetingDate">
+                            Preferred Meeting Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="meetingDate"
+                            name="meetingDate"
+                            required>
+
+                    </div>
+
+
+                    <!-- Message -->
+
+                    <div class="form-group">
+
+                        <label for="message">Your Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message here..."
+                            required
+                            minlength="10"></textarea>
+
+                    </div>
+
+
+                    <!-- Form Buttons -->
+
+                    <div class="form-buttons">
+
+                        <button type="submit" class="submit-btn">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            Submit
+                        </button>
+
+                        <button type="reset" class="clear-btn">
+                            <i class="fa-solid fa-rotate-left"></i>
+                            Clear
+                        </button>
+
+                    </div>
+
+
+                    <!-- Success/Error Message -->
+
+                    <p id="formStatus" role="status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+
+            <!-- ================= SOCIAL MEDIA ================= -->
+
+            <div class="social-contact-box">
+
+                <h2>Connect With Me</h2>
+
+                <p>
+                    You can also find me on these social media
+                    platforms and professional networks.
+                </p>
+
+
+                <div class="social-links">
+
+                    <!-- Facebook -->
+
+                    <a href="https://www.facebook.com/Teka Taye"
+                       class="social-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                        <span>Facebook</span>
+
+                    </a>
+
+
+                    <!-- Instagram -->
+
+                    <a href="https://www.instagram.com/tekaadmassu"
+                       class="social-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                        <span>Instagram</span>
+
+                    </a>
+
+
+                    <!-- TikTok -->
+
+                    <a href="https://www.tiktok.com/@tekalgnadmasu"
+                       class="social-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-tiktok"></i>
+
+                        <span>TikTok</span>
+
+                    </a>
+
+
+                    <!-- Telegram -->
+
+                    <a href="https://t.me/Taye75_eeeee_7"
+                       class="social-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-telegram"></i>
+
+                        <span>Telegram</span>
+
+                    </a>
+
+
+                    <!-- GitHub -->
+
+                    <a href="https://github.com/tekalgnadmasu1-del"
+                       class="social-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-github"></i>
+
+                        <span>GitHub</span>
+
+                    </a>
+
+
+                    <!-- Email -->
+
+                    <a href="mailto:tekalgnadmasu1@gmail.com"
+                       class="social-btn">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <span>Email</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <p>
+            &copy; 2026 Tekalgn Admassu. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- External JavaScript -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
